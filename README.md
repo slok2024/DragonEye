@@ -235,4 +235,4 @@ A：默认内存最多保留 10 万条记录（可自行调整），超出的旧
 
 > ⚠️ **发布与分发合规提醒**：Npcap 有自己的[再分发许可条款](https://npcap.com/license)，未经许可直接打包再分发 Npcap 安装程序可能违反其条款。建议在 Release 或文档中引导用户前往 Npcap 官网自行下载安装驱动，而不要在仓库或 Release 附件中直接附带 Npcap 安装包。
 
-使用 https://github.com/xuanyuanzhifeng/easytshark 项目进行的二次修改，在此表示感谢。
+## 使用 https://github.com/xuanyuanzhifeng/easytshark 项目进行的二次修改，在此表示感谢。
