@@ -1,5 +1,8 @@
 # 🐉 DragonEye 龙睛 · 网络抓包分析器
 
+<img width="1482" height="976" alt="image" src="https://github.com/user-attachments/assets/f943a1d7-3f13-4179-a412-2e652196b717" />
+<img width="1482" height="976" alt="image" src="https://github.com/user-attachments/assets/6b56d5c6-e0f7-46db-855b-6190a88775e7" />
+
 > 一款基于 **Scapy + Npcap + Tkinter** 的**全中文、单文件免安装、支持 Win7 32 位到 Win11** 实时网络抓包与协议分析工具。
 
 <p align="left">
